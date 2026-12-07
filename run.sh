@@ -1,7 +1,7 @@
 #!/bin/bash
 #
 # @brief   gen_py_module
-# @version 1.5.8
+# @version 1.5.9
 # @date    Sat Nov 14 20:45:00 2026
 # @company None, free software to use 2026
 # @author  Vladimir Roncevic <elektron.ronca@gmail.com>
